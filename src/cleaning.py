@@ -11,6 +11,6 @@ def standardise_columns(df):
 def clean_price(series):
     return pd.to_numeric(
         series.astype(str)
-              .str.replace("$", "", regex=False),
+              .str.replace(r"[$,]", "", regex=True),
         errors="coerce"
     )
