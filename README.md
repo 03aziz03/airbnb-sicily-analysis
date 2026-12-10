@@ -19,10 +19,6 @@ The data is not included in the repository. Download these files, unzip them and
 - `calendar.csv`
 - `reviews.csv`
 
-## How to run
-
-Install the packages listed in `requirements.txt`, then open `project.ipynb`, restart the kernel and run all cells. Reusable functions are in `src/`.
-
 ## Definitions
 
 - **Value index:** review value score divided by price per guest (higher is better).
